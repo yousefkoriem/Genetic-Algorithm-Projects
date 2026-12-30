@@ -1,0 +1,7 @@
+title: Genetic Algorithm Optimization Suite
+exclude:
+  - data
+  - notebooks
+  - uv.lock
+  - pyproject.toml
+  - main.py
