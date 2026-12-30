@@ -1,7 +1,7 @@
 [project]
 name = "genetic-algorithm-projects"
 version = "0.1.0"
-description = "Add your description here"
+description = "Evolutionary optimization comparing Genetic Algorithms against Lasso (feature selection) and RandomizedSearchCV (hyperparameter tuning) on the Wisconsin Breast Cancer dataset."
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
