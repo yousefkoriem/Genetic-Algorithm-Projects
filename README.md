@@ -13,8 +13,8 @@ Controlled experiments applying **Genetic Algorithms (GAs)** to two core machine
 
 | Notebook | Task | Baseline vs. GA |
 | :--- | :--- | :--- |
-| [`notebooks/feature-selection.ipynb`](notebooks/feature-selection.ipynb) | **Feature Selection** | **Lasso (L1 regularization)** vs. **Genetic Algorithm (0/1 Knapsack)** for `RandomForestClassifier` after stratified splitting, standardization, and iterative correlation pruning. |
-| [`notebooks/hyper-parameters.ipynb`](notebooks/hyper-parameters.ipynb) | **Hyperparameter Tuning** | **`RandomizedSearchCV`** vs. **Genetic Algorithm** for tuning `RandomForestClassifier` hyperparameters (correlation pruned to `\|r\| ≤ 0.70`). |
+| [`notebooks/feature-selection.ipynb`](https://github.com/yousefkoriem/Genetic-Algorithm-Projects/blob/master/notebooks/feature-selection.ipynb) | **Feature Selection** | **Lasso (L1 regularization)** vs. **Genetic Algorithm (0/1 Knapsack)** for `RandomForestClassifier` after stratified splitting, standardization, and iterative correlation pruning. |
+| [`notebooks/hyper-parameters.ipynb`](https://github.com/yousefkoriem/Genetic-Algorithm-Projects/blob/master/notebooks/hyper-parameters.ipynb) | **Hyperparameter Tuning** | **`RandomizedSearchCV`** vs. **Genetic Algorithm** for tuning `RandomForestClassifier` hyperparameters (correlation pruned to `\|r\| ≤ 0.70`). |
 
 ## Repository Structure
 
